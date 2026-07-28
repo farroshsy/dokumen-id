@@ -2,7 +2,7 @@
 
 **Type:** traffic / ads project
 **Primary metric:** monthly active users and search rankings. Not revenue.
-**Status:** not started
+**Status:** v1 built — NIK decoder + explainer. Not yet deployed.
 
 ---
 
