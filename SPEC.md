@@ -2,7 +2,7 @@
 
 **Type:** utility / traffic project
 **Primary metric:** monthly active users and search rankings.
-**Status:** v1 built — NIK decoder + explainer. Not yet deployed.
+**Status:** v1 live at https://dokumen-id.vercel.app
 
 ---
 
