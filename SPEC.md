@@ -1,7 +1,7 @@
 # dokumen-id — Indonesian document utilities
 
-**Type:** traffic / ads project
-**Primary metric:** monthly active users and search rankings. Not revenue.
+**Type:** utility / traffic project
+**Primary metric:** monthly active users and search rankings.
 **Status:** v1 built — NIK decoder + explainer. Not yet deployed.
 
 ---
@@ -55,17 +55,20 @@ competition is weakest.
 Each tool gets its own route and its own explainer page: the explanation is
 what ranks, the tool is what gets shared.
 
-## Monetisation
+## Monetisation — deliberately not yet
 
-AdSense, placed below the tool rather than around it. Be realistic: meaningful
-ad revenue needs tens of thousands of monthly visitors. Treat revenue as a
-by-product; **the portfolio claim is traffic**.
+No ads. Putting AdSense on a site with no keyword research, no distribution
+plan and no evidence anyone wants the tool is how you learn nothing and pay
+hosting for the privilege.
+
+Earn the traffic first. If it arrives, monetisation is a decision to make then,
+with real numbers to make it on. Ads as a portfolio claim belong to a separate
+project built for that purpose from the start.
 
 ## What to report on the portfolio
 
 Monthly active users, search position for target queries, and total lifetime
-users. If revenue stays trivial, say the number anyway or omit it — never dress
-it up.
+users. Traffic is the claim; there is no revenue claim to make.
 
 ## Definition of done for v1
 
